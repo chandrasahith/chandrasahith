@@ -47,7 +47,7 @@
                     and figuring things out along the way.
                 </p>
 
-                <a class="resume-link" href="assets/resume/Chandra-Sahith-Resume.pdf" target="_blank" rel="noopener noreferrer">
+                <a class="resume-link" href="assets/resume/Sahith.pdf" target="_blank" rel="noopener noreferrer">
                     <span>Resume</span>
                     <span class="resume-arrow">↗</span>
                 </a>
@@ -76,6 +76,12 @@
                             <span class="email-arrow">↗</span>
                         </span>
                     </div>
+                </div>
+            </div>
+
+            <div class="hero-visual">
+                <div class="hero-photo-frame">
+                    <img class="hero-photo" src="assets/IMG_20250202_213629.jpg" alt="Chandra Sahith">
                 </div>
             </div>
         </section>
@@ -127,66 +133,119 @@
             <div class="projects-content">
                 <h2>Projects</h2>
 
-                <div class="projects-list">
-                    <!-- Project 1: Optima -->
-                    <div class="project-card">
-                        <div class="project-header">
-                            <div>
-                                <h3>Optima</h3>
-                                <p class="project-tagline">Price Comparison &amp; Deal Discovery Engine · Ongoing</p>
-                            </div>
-                            <div class="project-links">
+                <div class="projects-layout">
+                    <!-- Featured Spotlight: Optima -->
+                    <article class="project-card project-featured">
+                        <div class="project-featured-info">
+                            <div class="project-meta-row">
+                                <span class="project-status status-featured">Featured · In Progress</span>
                                 <a class="project-link" href="https://github.com/chandrasahith" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
                             </div>
-                        </div>
 
-                        <p class="project-description">
-                            A smart search and price comparison tool designed to help users find products across different online sources at the optimal price point. Focuses on efficient data extraction and pricing insights.
-                        </p>
+                            <h3>Optima</h3>
+                            <p class="project-tagline">Price Comparison &amp; Deal Discovery Engine</p>
 
-                        <ul class="project-bullets">
-                            <li><strong>Data Extraction:</strong> Engineered asynchronous parsers and REST endpoints to extract and normalize live product pricing.</li>
-                            <li><strong>User Experience:</strong> Designed a responsive, clutter-free search interface with quick filtering by price, retailer, and specs.</li>
-                        </ul>
+                            <p class="project-description">
+                                A smart search and price comparison platform built to help users find products at the best available price across online stores.
+                            </p>
 
-                        <div class="project-tags">
-                            <span>React</span>
-                            <span>Node.js</span>
-                            <span>REST APIs</span>
-                            <span>Web Scraping</span>
-                            <span>Tailwind CSS</span>
-                        </div>
-                    </div>
+                            <ul class="project-bullets">
+                                <li><strong>Data Extraction:</strong> Asynchronous parsers and REST APIs for live price normalization.</li>
+                                <li><strong>Search UX:</strong> Fast filtering across retailers, specs, and price history.</li>
+                            </ul>
 
-                    <!-- Project 2: Salon & Beauty Marketplace -->
-                    <div class="project-card">
-                        <div class="project-header">
-                            <div>
-                                <h3>Salon &amp; Beauty Marketplace</h3>
-                                <p class="project-tagline">Full-Stack Marketplace &amp; Management Portal</p>
+                            <div class="project-tags">
+                                <span>React</span>
+                                <span>Node.js</span>
+                                <span>REST APIs</span>
+                                <span>Web Scraping</span>
+                                <span>Tailwind CSS</span>
                             </div>
-                            <div class="project-links">
-                                <a class="project-link" href="https://salon-shop-blond.vercel.app/" target="_blank" rel="noopener noreferrer">Live Demo ↗</a>
+                        </div>
+
+                        <div class="project-preview" aria-hidden="true">
+                            <div class="preview-window">
+                                <div class="preview-topbar">
+                                    <div class="preview-dots">
+                                        <span></span><span></span><span></span>
+                                    </div>
+                                    <span class="preview-url">optima.app/search</span>
+                                </div>
+                                <div class="preview-body">
+                                    <div class="preview-search">
+                                        <span class="preview-search-dot"></span>
+                                        <span>Compare prices across stores...</span>
+                                    </div>
+                                    <div class="preview-rows">
+                                        <div class="preview-row preview-row-best">
+                                            <div>
+                                                <span class="preview-store">Store A</span>
+                                                <span class="preview-badge">Best Price</span>
+                                            </div>
+                                            <span class="preview-price">₹42,990</span>
+                                        </div>
+                                        <div class="preview-row">
+                                            <span class="preview-store">Store B</span>
+                                            <span class="preview-price muted">₹46,499</span>
+                                        </div>
+                                        <div class="preview-row">
+                                            <span class="preview-store">Store C</span>
+                                            <span class="preview-price muted">₹48,900</span>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </article>
+
+                    <!-- Secondary Compact 2-Column Row -->
+                    <div class="projects-subgrid">
+                        <!-- Project 2: DeepWork -->
+                        <article class="project-card project-compact">
+                            <div class="project-meta-row">
+                                <span class="project-status">Completed · Desktop &amp; Web</span>
                                 <a class="project-link" href="https://github.com/chandrasahith" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
                             </div>
-                        </div>
 
-                        <p class="project-description">
-                            An end-to-end salon services marketplace connecting clients with beauty professionals, complete with real-time schedule management and an administrative dashboard.
-                        </p>
+                            <h3>DeepWork</h3>
+                            <p class="project-tagline">Focus Timer &amp; Windows Workspace</p>
 
-                        <ul class="project-bullets">
-                            <li><strong>Appointment Workflow:</strong> Implemented interactive service selection, appointment calendar scheduling, and customer booking confirmations.</li>
-                            <li><strong>Admin Portal:</strong> Built a centralized management dashboard for salon administrators to configure service catalogs, staff availability, and appointment slots.</li>
-                        </ul>
+                            <p class="project-description">
+                                Built a focus timer and session planner with a React/TypeScript interface and a Rust/Tauri Windows app. Embeds selected apps inside a focused workspace, supports in-session switching, restores windows on completion, and tracks session history via local storage with optional Supabase sync.
+                            </p>
 
-                        <div class="project-tags">
-                            <span>Next.js 13</span>
-                            <span>TypeScript</span>
-                            <span>Tailwind CSS</span>
-                            <span>Redux Toolkit</span>
-                            <span>Headless UI</span>
-                        </div>
+                            <div class="project-tags">
+                                <span>React</span>
+                                <span>TypeScript</span>
+                                <span>Rust</span>
+                                <span>Tauri</span>
+                                <span>Windows API</span>
+                                <span>Supabase</span>
+                                <span>Vercel</span>
+                            </div>
+                        </article>
+
+                        <!-- Project 3: Personal Portfolio -->
+                        <article class="project-card project-compact">
+                            <div class="project-meta-row">
+                                <span class="project-status">In Progress · Web</span>
+                                <a class="project-link" href="https://github.com/chandrasahith" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
+                            </div>
+
+                            <h3>Personal Portfolio</h3>
+                            <p class="project-tagline">Minimal Developer Website (This Site)</p>
+
+                            <p class="project-description">
+                                Designing and building my personal portfolio from scratch with semantic HTML, custom CSS layouts, and lightweight vanilla JavaScript. Focused on clean typography, responsive grids, scroll-spy navigation, and subtle UI interactions.
+                            </p>
+
+                            <div class="project-tags">
+                                <span>HTML5</span>
+                                <span>CSS3</span>
+                                <span>JavaScript</span>
+                                <span>Responsive UI</span>
+                            </div>
+                        </article>
                     </div>
                 </div>
             </div>
