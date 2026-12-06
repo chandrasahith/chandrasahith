@@ -28,6 +28,7 @@
             <a href="#skills">Skills</a>
             <a href="#education">Education</a>
             <a href="#contact">Contact</a>
+            <a class="nav-external" href="https://github.com/search?q=is%3Apr+author%3Achandrasahith+-user%3Achandrasahith+is%3Apublic+is%3Amerged&amp;type=pullrequests" target="_blank" rel="noopener noreferrer">Open Source <span class="nav-arrow">↗</span></a>
         </nav>
     </header>
 
@@ -88,8 +89,6 @@
 
         <!-- About Section -->
         <section class="about-section" id="about">
-            <div class="section-label"></div>
-
             <div class="about-content">
                 <h2>About</h2>
 
@@ -128,133 +127,107 @@
 
         <!-- Projects Section -->
         <section class="projects-section" id="projects">
-            <div class="section-label"></div>
-
             <div class="projects-content">
                 <h2>Projects</h2>
 
                 <div class="projects-layout">
-                    <!-- Featured Spotlight: Optima -->
-                    <article class="project-card project-featured">
-                        <div class="project-featured-info">
-                            <div class="project-meta-row">
-                                <span class="project-status status-featured">Featured · In Progress</span>
-                                <a class="project-link" href="https://github.com/chandrasahith" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
-                            </div>
-
-                            <h3>Optima</h3>
-                            <p class="project-tagline">Price Comparison &amp; Deal Discovery Engine</p>
-
-                            <p class="project-description">
-                                A smart search and price comparison platform built to help users find products at the best available price across online stores.
-                            </p>
-
-                            <ul class="project-bullets">
-                                <li><strong>Data Extraction:</strong> Asynchronous parsers and REST APIs for live price normalization.</li>
-                                <li><strong>Search UX:</strong> Fast filtering across retailers, specs, and price history.</li>
-                            </ul>
-
-                            <div class="project-tags">
-                                <span>React</span>
-                                <span>Node.js</span>
-                                <span>REST APIs</span>
-                                <span>Web Scraping</span>
-                                <span>Tailwind CSS</span>
-                            </div>
+                    <!-- Featured Overlapping Showcase: Optima -->
+                    <article class="project-showcase">
+                        <div class="project-showcase-media">
+                            <img src="assets/optima-preview.png" alt="Optima AI-powered personal shopping platform interface">
                         </div>
 
-                        <div class="project-preview" aria-hidden="true">
-                            <div class="preview-window">
-                                <div class="preview-topbar">
-                                    <div class="preview-dots">
-                                        <span></span><span></span><span></span>
-                                    </div>
-                                    <span class="preview-url">optima.app/search</span>
-                                </div>
-                                <div class="preview-body">
-                                    <div class="preview-search">
-                                        <span class="preview-search-dot"></span>
-                                        <span>Compare prices across stores...</span>
-                                    </div>
-                                    <div class="preview-rows">
-                                        <div class="preview-row preview-row-best">
-                                            <div>
-                                                <span class="preview-store">Store A</span>
-                                                <span class="preview-badge">Best Price</span>
-                                            </div>
-                                            <span class="preview-price">₹42,990</span>
-                                        </div>
-                                        <div class="preview-row">
-                                            <span class="preview-store">Store B</span>
-                                            <span class="preview-price muted">₹46,499</span>
-                                        </div>
-                                        <div class="preview-row">
-                                            <span class="preview-store">Store C</span>
-                                            <span class="preview-price muted">₹48,900</span>
-                                        </div>
-                                    </div>
-                                </div>
+                        <div class="project-showcase-content">
+                            <div class="project-showcase-header">
+                                <span class="project-overline">Featured Project</span>
+                                <h3 class="project-showcase-title">Optima</h3>
+                            </div>
+
+                            <div class="project-showcase-box">
+                                <p class="project-description">
+                                    An AI-powered personal shopping platform helping users find products tailored to their needs, budget, and lifestyle. Compares Indian retailers on reviews, reliability, warranty, and delivery, with a personal Shelf for smarter recommendations.
+                                </p>
+                            </div>
+
+                            <ul class="project-tech-list">
+                                <li>Next.js</li>
+                                <li>TypeScript</li>
+                                <li>FastAPI</li>
+                                <li>PostgreSQL</li>
+                                <li>Redis</li>
+                                <li>Elasticsearch</li>
+                                <li>Playwright</li>
+                                <li>AWS</li>
+                            </ul>
+
+                            <div class="project-icon-links">
+                                <a class="" href="https://github.com/chandrasahith" aria-label="Optima GitHub Repository (coming soon)" title="GitHub link coming soon">
+                                <svg viewBox="0 0 24 24" aria-hidden="true">
+                                        <path d="M12 2.5a9.5 9.5 0 0 0-3 18.51c.47.09.65-.2.65-.46v-1.63c-2.65.58-3.21-1.12-3.21-1.12-.43-1.1-1.06-1.39-1.06-1.39-.87-.59.07-.58.07-.58.96.07 1.47.99 1.47.99.86 1.47 2.25 1.05 2.8.8.09-.62.34-1.05.61-1.29-2.12-.24-4.35-1.06-4.35-4.72 0-1.04.37-1.89.99-2.56-.1-.24-.43-1.21.09-2.53 0 0 .81-.26 2.62.98a9.12 9.12 0 0 1 4.77 0c1.81-1.24 2.62-.98 2.62-.98.52 1.32.19 2.29.09 2.53.62.67.99 1.52.99 2.56 0 3.67-2.24 4.47-4.37 4.71.35.3.65.87.65 1.76v2.61c0 .26.17.56.66.46A9.5 9.5 0 0 0 12 2.5Z"></path>
+                                    </svg>
+                                </a>
+                                <a class="" href="#" aria-label="Optima Live Site (coming soon)" title="Live site link coming soon">
+                                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                                        <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path>
+                                        <polyline points="15 3 21 3 21 9"></polyline>
+                                        <line x1="10" y1="14" x2="21" y2="3"></line>
+                                    </svg>
+                                </a>
                             </div>
                         </div>
                     </article>
 
-                    <!-- Secondary Compact 2-Column Row -->
-                    <div class="projects-subgrid">
-                        <!-- Project 2: DeepWork -->
-                        <article class="project-card project-compact">
-                            <div class="project-meta-row">
-                                <span class="project-status">Completed · Desktop &amp; Web</span>
-                                <a class="project-link" href="https://github.com/chandrasahith" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
+                    <!-- Showcase 2: DeepWork (Alternating Left Content / Right Media) -->
+                    <article class="project-showcase project-showcase-reverse">
+                        <div class="project-showcase-media project-media-framed">
+                            <img src="assets/deepwork-preview.png" alt="DeepWork focus timer and Windows workspace preview">
+                        </div>
+
+                        <div class="project-showcase-content">
+                            <div class="project-showcase-header">
+                                
+                                <h3 class="project-showcase-title">DeepWork</h3>
                             </div>
 
-                            <h3>DeepWork</h3>
-                            <p class="project-tagline">Focus Timer &amp; Windows Workspace</p>
-
-                            <p class="project-description">
-                                Built a focus timer and session planner with a React/TypeScript interface and a Rust/Tauri Windows app. Embeds selected apps inside a focused workspace, supports in-session switching, restores windows on completion, and tracks session history via local storage with optional Supabase sync.
-                            </p>
-
-                            <div class="project-tags">
-                                <span>React</span>
-                                <span>TypeScript</span>
-                                <span>Rust</span>
-                                <span>Tauri</span>
-                                <span>Windows API</span>
-                                <span>Supabase</span>
-                                <span>Vercel</span>
-                            </div>
-                        </article>
-
-                        <!-- Project 3: Personal Portfolio -->
-                        <article class="project-card project-compact">
-                            <div class="project-meta-row">
-                                <span class="project-status">In Progress · Web</span>
-                                <a class="project-link" href="https://github.com/chandrasahith" target="_blank" rel="noopener noreferrer">GitHub ↗</a>
+                            <div class="project-showcase-box">
+                                <p class="project-description">
+                                    A focus and productivity app combining a countdown timer, task planning, and session history in one workspace. The browser app covers timers and planning, while the Windows desktop app embeds selected apps into a focused workspace with Supabase sign-in and optional sync.
+                                </p>
                             </div>
 
-                            <h3>Personal Portfolio</h3>
-                            <p class="project-tagline">Minimal Developer Website (This Site)</p>
+                            <ul class="project-tech-list">
+                                <li>React 19</li>
+                                <li>TypeScript</li>
+                                <li>Tauri 2</li>
+                                <li>Rust</li>
+                                <li>Windows API</li>
+                                <li>Supabase</li>
+                                <li>Postgres</li>
+                                <li>Vercel</li>
+                            </ul>
 
-                            <p class="project-description">
-                                Designing and building my personal portfolio from scratch with semantic HTML, custom CSS layouts, and lightweight vanilla JavaScript. Focused on clean typography, responsive grids, scroll-spy navigation, and subtle UI interactions.
-                            </p>
-
-                            <div class="project-tags">
-                                <span>HTML5</span>
-                                <span>CSS3</span>
-                                <span>JavaScript</span>
-                                <span>Responsive UI</span>
+                            <div class="project-icon-links">
+                                <a class="icon-btn" href="https://github.com/chandrasahith/deepwork" target="_blank" rel="noopener noreferrer" aria-label="DeepWork GitHub Repository" title="GitHub">
+                                    <svg viewBox="0 0 24 24" aria-hidden="true">
+                                        <path d="M12 2.5a9.5 9.5 0 0 0-3 18.51c.47.09.65-.2.65-.46v-1.63c-2.65.58-3.21-1.12-3.21-1.12-.43-1.1-1.06-1.39-1.06-1.39-.87-.59.07-.58.07-.58.96.07 1.47.99 1.47.99.86 1.47 2.25 1.05 2.8.8.09-.62.34-1.05.61-1.29-2.12-.24-4.35-1.06-4.35-4.72 0-1.04.37-1.89.99-2.56-.1-.24-.43-1.21.09-2.53 0 0 .81-.26 2.62.98a9.12 9.12 0 0 1 4.77 0c1.81-1.24 2.62-.98 2.62-.98.52 1.32.19 2.29.09 2.53.62.67.99 1.52.99 2.56 0 3.67-2.24 4.47-4.37 4.71.35.3.65.87.65 1.76v2.61c0 .26.17.56.66.46A9.5 9.5 0 0 0 12 2.5Z"></path>
+                                    </svg>
+                                </a>
+                                <a class="icon-btn" href="https://deepwork-workspace.vercel.app/" target="_blank" rel="noopener noreferrer" aria-label="DeepWork Live Website" title="Live Website">
+                                    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                                        <path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path>
+                                        <polyline points="15 3 21 3 21 9"></polyline>
+                                        <line x1="10" y1="14" x2="21" y2="3"></line>
+                                    </svg>
+                                </a>
                             </div>
-                        </article>
-                    </div>
+                        </div>
+                    </article>
                 </div>
             </div>
         </section>
 
         <!-- Skills Section -->
         <section class="skills-section" id="skills">
-            <div class="section-label"></div>
-
             <div class="skills-content">
                 <h2>Skills</h2>
 
@@ -276,7 +249,7 @@
                             <span>HTML</span>
                             <span>CSS</span>
                             <span>React</span>
-                            <span>Node.js</span>
+                            <span>Next.js</span>
                             <span>Tailwind CSS</span>
                             <span>APIs</span>
                             <span>npm</span>
@@ -320,8 +293,6 @@
 
         <!-- Education Section -->
         <section class="education-section" id="education">
-            <div class="section-label"></div>
-
             <div class="education-content">
                 <div class="education-list">
                     <h2>Education</h2>
@@ -358,8 +329,6 @@
 
         <!-- Contact Section -->
         <section class="contact-section" id="contact">
-            <div class="section-label"></div>
-
             <div class="contact-content">
                 <h2>Let's Connect</h2>
                 <p>
